@@ -1,5 +1,5 @@
 /**
- * Contenido editable del sitio de marca personal E Estrada.
+ * Contenido editable del sitio de marca personal Esme Estrada.
  * Actualizá los placeholders de contacto, redes y proyectos en este archivo.
  */
 
@@ -8,7 +8,7 @@ export const CONTACT_CONFIG = {
   whatsappUrl: 'https://wa.me/[WHATSAPP_NUMBER_WITH_COUNTRY_CODE]',
   linkedinUrl: 'https://www.linkedin.com/in/[LINKEDIN_USERNAME]',
   behanceUrl: 'https://www.behance.net/[BEHANCE_USERNAME]',
-  email: '[EMAIL_DE_CONTACTO]',
+  email: 'eestradablanco@gmail.com',
 } as const;
 
 export const NAV_LINKS = [
@@ -20,8 +20,8 @@ export const NAV_LINKS = [
 ] as const;
 
 export const HERO_MEDIA = {
-  image: '/src/assets/images/hero_editorial_composition_1795115336570.jpg',
-  alt: 'Composición editorial minimalista con papel de algodón, arco de cerámica terracota, piedra travertino y lino verde botella bajo luz natural',
+  image: '/assets/aistudio/Logo_en_Negativo__3__3a9453e5.png',
+  alt: 'Espacio de trabajo creativo editando fotografía de Buenos Aires en computadora portátil, acompañado de cuaderno con notas terracota y café frío',
 };
 
 export interface CapabilityItem {

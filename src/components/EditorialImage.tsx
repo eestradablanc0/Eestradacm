@@ -12,7 +12,7 @@ interface EditorialImageProps {
 export const EditorialImage: React.FC<EditorialImageProps> = ({
   src,
   alt,
-  fallbackLabel = 'E Estrada',
+  fallbackLabel = 'Esme Estrada',
   className = '',
   imgClassName = '',
   priority = false,
@@ -37,30 +37,13 @@ export const EditorialImage: React.FC<EditorialImageProps> = ({
           role="img"
           aria-label={alt}
         >
-          <svg
-            width="48"
-            height="48"
-            viewBox="0 0 48 48"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
+          <img
+            src="/assets/aistudio/Logo_EE_ede66758.png"
+            alt=""
             aria-hidden="true"
-            className="mb-4"
-          >
-            <rect
-              x="4"
-              y="4"
-              width="40"
-              height="40"
-              stroke="#BCBCB6"
-              strokeWidth="1.2"
-            />
-            <path
-              d="M15 15H33M15 15V33M15 33H33"
-              stroke="#383733"
-              strokeWidth="1.6"
-            />
-            <path d="M15 24H29" stroke="#C65C3B" strokeWidth="2" />
-          </svg>
+            referrerPolicy="no-referrer"
+            className="mb-4 h-12 w-auto object-contain opacity-85"
+          />
           <span className="font-serif text-base text-[#383733]">
             {fallbackLabel}
           </span>

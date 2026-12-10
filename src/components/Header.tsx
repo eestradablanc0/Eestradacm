@@ -38,7 +38,7 @@ export const Header: React.FC = () => {
         {/* Zone 1: Single-line Brand Wordmark */}
         <a
           href="#inicio"
-          aria-label="E Estrada — Ir al inicio"
+          aria-label="Esme Estrada — Ir al inicio"
           className="inline-flex items-center whitespace-nowrap shrink-0 transition-opacity duration-200 hover:opacity-80"
         >
           <BrandLogo />

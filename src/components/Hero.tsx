@@ -90,7 +90,7 @@ export const Hero: React.FC = () => {
               <EditorialImage
                 src={HERO_MEDIA.image}
                 alt={HERO_MEDIA.alt}
-                fallbackLabel="E Estrada — Estrategia + Exploración"
+                fallbackLabel="Esme Estrada — Estrategia + Exploración"
                 priority
                 className="relative z-10 h-full w-full border border-[#BCBCB6]/45"
                 imgClassName="transition-transform duration-700 ease-out hover:scale-[1.02]"

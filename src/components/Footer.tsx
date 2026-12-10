@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5">
           <a
             href="#inicio"
-            aria-label="Volver arriba — E Estrada"
+            aria-label="Volver arriba — Esme Estrada"
             className="inline-flex items-center whitespace-nowrap shrink-0"
           >
             <BrandLogo />
@@ -45,7 +45,7 @@ export const Footer: React.FC = () => {
           <span aria-hidden="true" className="text-[#BCBCB6]">
             ·
           </span>
-          <p className="tabular-nums">© {currentYear} E Estrada</p>
+          <p className="tabular-nums">© {currentYear} Esme Estrada</p>
         </div>
       </div>
     </footer>
