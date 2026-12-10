@@ -24,6 +24,11 @@ export const HERO_MEDIA = {
   alt: 'Espacio de trabajo creativo editando fotografía de Buenos Aires en computadora portátil, acompañado de cuaderno con notas terracota y café frío',
 };
 
+export const ABOUT_MEDIA = {
+  image: '/assets/aistudio/WhatsApp_Image_2026-07-31_at_1.04.55_PM__2__3bce2f74.jpeg',
+  alt: 'Retrato editorial de Esme Estrada en tonos neutros claros',
+};
+
 export interface CapabilityItem {
   number: string;
   title: string;
@@ -185,38 +190,5 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Mesa de trabajo editorial con cuaderno de papel algodón, muestras textiles verde botella y taza terracota como portada editable de Marketing Digital',
     externalUrl: 'https://www.behance.net/[BEHANCE_PROYECTO_05]',
     linkLabel: 'Ver proyecto completo',
-  },
-];
-
-export interface ProcessStep {
-  number: string;
-  title: string;
-  description: string;
-}
-
-export const PROCESS_STEPS: ProcessStep[] = [
-  {
-    number: '01',
-    title: 'Observar',
-    description:
-      'Entender la marca, su audiencia, su contexto y las necesidades reales detrás del pedido.',
-  },
-  {
-    number: '02',
-    title: 'Explorar',
-    description:
-      'Investigar posibilidades, detectar oportunidades de comunicación y considerar distintos enfoques.',
-  },
-  {
-    number: '03',
-    title: 'Conectar',
-    description:
-      'Encontrar la idea, el mensaje y la dirección creativa que tengan sentido para el objetivo.',
-  },
-  {
-    number: '04',
-    title: 'Resolver',
-    description:
-      'Transformar la propuesta en contenido concreto y comunicación digital realizable.',
   },
 ];

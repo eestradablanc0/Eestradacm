@@ -1,6 +1,6 @@
 import React from 'react';
-import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { CONTACT_CONFIG, HERO_MEDIA } from '../data/content';
+import { ArrowDownRight } from 'lucide-react';
+import { HERO_MEDIA } from '../data/content';
 import { BrandMonogramMark } from './BrandLogo';
 import { EditorialImage } from './EditorialImage';
 
@@ -37,42 +37,27 @@ export const Hero: React.FC = () => {
               <h1 className="font-serif text-[clamp(2.45rem,4.4vw,4.1rem)] font-normal leading-[1.08] tracking-[-0.025em] text-[#383733] max-w-[17ch]">
                 Pienso{' '}
                 <span className="italic text-[#C65C3B]">ideas</span>. Encuentro{' '}
-                <span className="italic text-[#C65C3B]">caminos</span>. Las llevo
-                a digital.
+                <span className="italic text-[#C65C3B]">caminos</span>. Los llevo
+                al feed.
               </h1>
 
-              {/* Core Positioning Statement */}
-              <p className="mt-8 max-w-[54ch] text-[18px] font-medium leading-[1.55] text-[#383733] md:text-[19px]">
-                Combino estrategia, creatividad y contenido para conectar marcas
-                con sus audiencias.
-              </p>
-
-              {/* Short Professional Introduction */}
-              <p className="mt-4 max-w-[54ch] text-[15.5px] leading-[1.7] text-[#5E5C56]">
-                Soy Esme Estrada. Trabajo en Social Media y creación de
-                contenido, con interés en la estrategia detrás de cada idea y en
-                cómo llevarla a la práctica.
+              {/* Positioning & Differential */}
+              <p className="mt-8 max-w-[52ch] text-[16.5px] leading-[1.7] text-[#5E5C56] md:text-[17.5px]">
+                Con formación en publicidad, me enfoco en bajar conceptos de
+                marca a piezas reales. Combino pensamiento estratégico,
+                producción audiovisual e IA para resolver campañas de punta a
+                punta.
               </p>
             </div>
 
-            {/* CTAs: Single Primary Terracotta Anchor + Secondary Bottle Green Outline */}
-            <div className="mt-10 flex flex-wrap items-center gap-4">
+            {/* Primary CTA */}
+            <div className="mt-10 flex flex-wrap items-center">
               <a
                 href="#proyectos"
                 className="inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-[#C65C3B] px-6 py-3 text-[15px] font-medium text-[#F5F3EC] transition-colors duration-200 hover:bg-[#A94A2D] whitespace-nowrap shrink-0"
               >
                 <span>Conocé mis proyectos</span>
                 <ArrowDownRight size={17} strokeWidth={1.75} aria-hidden="true" />
-              </a>
-
-              <a
-                href={CONTACT_CONFIG.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[46px] items-center gap-2.5 rounded-sm border border-[#2C4A43] px-6 py-3 text-[15px] font-medium text-[#2C4A43] transition-colors duration-200 hover:bg-[#2C4A43] hover:text-[#F5F3EC] whitespace-nowrap shrink-0"
-              >
-                <span>Hablemos</span>
-                <ArrowUpRight size={17} strokeWidth={1.75} aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -110,39 +95,6 @@ export const Hero: React.FC = () => {
               <span>Estrategia + Exploración</span>
               <span aria-hidden="true" className="h-px flex-1 bg-[#BCBCB6]/60" />
               <span className="font-serif italic text-[#383733]">Ideas en forma</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Full-Width Editorial Thesis Row Below Hero Split */}
-        <div className="mt-16 border-t border-[#BCBCB6]/60 pt-7 md:mt-20">
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 md:gap-10">
-            <div>
-              <p className="text-[13px] font-medium text-[#2C4A43]">
-                Observación de redes
-              </p>
-              <p className="mt-1.5 text-[14.5px] leading-[1.6] text-[#5E5C56]">
-                Entender cómo circulan los mensajes, qué conversa la audiencia y
-                dónde hay espacio real para una marca.
-              </p>
-            </div>
-            <div>
-              <p className="text-[13px] font-medium text-[#2C4A43]">
-                Criterio creativo y estratégico
-              </p>
-              <p className="mt-1.5 text-[14.5px] leading-[1.6] text-[#5E5C56]">
-                Conectar objetivos de comunicación con ideas claras, sensibles a
-                la identidad de cada proyecto.
-              </p>
-            </div>
-            <div>
-              <p className="text-[13px] font-medium text-[#2C4A43]">
-                Bajada práctica
-              </p>
-              <p className="mt-1.5 text-[14.5px] leading-[1.6] text-[#5E5C56]">
-                Encontrar soluciones concretas con los recursos disponibles y
-                llevar el pensamiento a piezas reales.
-              </p>
             </div>
           </div>
         </div>

@@ -2,10 +2,8 @@ import { About } from './components/About';
 import { Capabilities } from './components/Capabilities';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
-import { Growth } from './components/Growth';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
-import { Process } from './components/Process';
 import { Projects } from './components/Projects';
 
 export default function App() {
@@ -25,8 +23,6 @@ export default function App() {
         <About />
         <Capabilities />
         <Projects />
-        <Process />
-        <Growth />
         <Contact />
       </main>
 

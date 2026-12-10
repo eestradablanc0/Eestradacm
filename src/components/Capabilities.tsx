@@ -26,7 +26,7 @@ export const Capabilities: React.FC = () => {
         </div>
 
         {/* Architectural Editorial 2x2 Hairline Grid (No Generic Cards) */}
-        <div className="mt-14 border-t border-[#BCBCB6]/75">
+        <div className="mt-14 border-y border-[#BCBCB6]/75">
           <div className="grid grid-cols-1 md:grid-cols-2">
             {CAPABILITIES.map((item, idx) => {
               const isRightColumn = idx % 2 === 1;
@@ -59,14 +59,10 @@ export const Capabilities: React.FC = () => {
                     <h3 className="mt-4 font-serif text-[26px] font-normal leading-[1.2] tracking-[-0.015em] text-[#383733]">
                       {item.title}
                     </h3>
-
-                    <p className="mt-4 text-[15px] leading-[1.7] text-[#5E5C56]">
-                      {item.description}
-                    </p>
                   </div>
 
                   {/* Clean Unboxed Focus Lines */}
-                  <ul className="mt-7 space-y-2 border-t border-[#BCBCB6]/40 pt-5">
+                  <ul className="mt-6 space-y-2.5 border-t border-[#BCBCB6]/40 pt-5">
                     {item.pillars.map((pillar) => (
                       <li
                         key={pillar}
@@ -83,22 +79,6 @@ export const Capabilities: React.FC = () => {
                 </article>
               );
             })}
-          </div>
-        </div>
-
-        {/* Connected Process Thread Strip */}
-        <div className="mt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[#BCBCB6]/75 pt-6 text-[13.5px] text-[#5E5C56]">
-          <span className="font-medium text-[#383733]">
-            Un proceso integrado
-          </span>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[#2C4A43]">
-            <span>Lectura estratégica</span>
-            <span aria-hidden="true" className="text-[#BCBCB6]">→</span>
-            <span>Dirección creativa</span>
-            <span aria-hidden="true" className="text-[#BCBCB6]">→</span>
-            <span>Producción de contenido</span>
-            <span aria-hidden="true" className="text-[#BCBCB6]">→</span>
-            <span>Presencia en redes</span>
           </div>
         </div>
       </div>
